@@ -4,7 +4,7 @@
 ![Tests](https://img.shields.io/badge/tests-144%20passing-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-**[Try it live →]([https://your-app.streamlit.app](https://vulntriage-fiyswermaijzepvarqsytj.streamlit.app/))**
+**[Try it live →](https://vulntriage-fiyswermaijzepvarqsytj.streamlit.app/)**
 
 An agentic vulnerability-triage copilot. It takes raw scanner output, works out
 which findings actually matter by cross-referencing three live public feeds, and
