@@ -1,0 +1,62 @@
+{
+  "CVE-2023-48795": {
+    "probability": 0.93305,
+    "percentile": 0.99826
+  },
+  "CVE-2022-22965": {
+    "probability": 0.99677,
+    "percentile": 0.99949
+  },
+  "CVE-2021-44228": {
+    "probability": 0.99999,
+    "percentile": 1.0
+  },
+  "CVE-2021-26855": {
+    "probability": 0.99999,
+    "percentile": 0.99991
+  },
+  "CVE-2020-1472": {
+    "probability": 0.993,
+    "percentile": 0.99935
+  },
+  "CVE-2019-0708": {
+    "probability": 0.99999,
+    "percentile": 0.99999
+  },
+  "CVE-2018-15473": {
+    "probability": 0.98631,
+    "percentile": 0.9992
+  },
+  "CVE-2017-0144": {
+    "probability": 0.9923,
+    "percentile": 0.99932
+  },
+  "CVE-2016-2183": {
+    "probability": 0.95707,
+    "percentile": 0.99865
+  },
+  "CVE-2016-2115": {
+    "probability": 0.10232,
+    "percentile": 0.95188
+  },
+  "CVE-2014-3566": {
+    "probability": 0.99999,
+    "percentile": 1.0
+  },
+  "CVE-2014-0160": {
+    "probability": 0.99999,
+    "percentile": 0.99997
+  },
+  "CVE-2011-3389": {
+    "probability": 0.73327,
+    "percentile": 0.99406
+  },
+  "CVE-1999-0524": {
+    "probability": 0.31586,
+    "percentile": 0.98109
+  },
+  "CVE-1999-0517": {
+    "probability": 0.27166,
+    "percentile": 0.97849
+  }
+}

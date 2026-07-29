@@ -1,0 +1,18 @@
+streamlit>=1.50.0
+langgraph>=0.2.0
+langgraph-checkpoint>=2.0.0
+pandas>=2.0.0
+requests>=2.31.0
+
+# --- research agent (FAISS retrieval) ---
+faiss-cpu>=1.8.0
+scikit-learn>=1.3.0        # TF-IDF fallback backend, small
+
+# --- optional: semantic embeddings ---
+# Pulls PyTorch (~2.5GB). The research agent uses this automatically when
+# present and falls back to TF-IDF when it isn't. Install with:
+#     pip install sentence-transformers
+# sentence-transformers>=3.0.0
+
+# --- development ---
+pytest>=8.0.0

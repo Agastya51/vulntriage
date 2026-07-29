@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Live feed cache is machine-local. The committed seed lives in
+# data/seed_cache/ and is used when this is empty.
+cache/
+
+# Scans you drop in locally stay local — never commit a real client scan.
+data/*.csv
+!data/sample_scan.csv
+data/*.xml
+data/*.nessus
