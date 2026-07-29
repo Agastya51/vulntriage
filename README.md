@@ -9,10 +9,7 @@ which findings actually matter by cross-referencing three live public feeds, and
 drafts remediation tickets — but stops and waits for a human before anything is
 filed.
 
-<!-- Replace this with a screenshot of the "The reordering" tab.
-     Save it as docs/screenshot.png and uncomment:
 ![VulnTriage](docs/screenshot.png)
--->
 
 ---
 
